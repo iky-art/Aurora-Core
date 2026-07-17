@@ -1,0 +1,35 @@
+.hero h1{
+
+    font-size:60px;
+
+}
+
+.hero p{
+
+    margin:20px 0;
+
+    color:var(--text-secondary);
+
+}
+
+.hero button{
+
+    padding:14px 28px;
+
+    border:none;
+
+    border-radius:var(--radius);
+
+    background:var(--primary);
+
+    color:white;
+
+    transition:var(--transition);
+
+}
+
+.hero button:hover{
+
+    transform:translateY(-3px);
+
+}

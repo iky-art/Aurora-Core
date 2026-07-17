@@ -1,0 +1,20 @@
+:root{
+
+    --primary:#5B5DF0;
+    --secondary:#8B5CF6;
+
+    --background:#09090B;
+    --surface:#18181B;
+
+    --text:#FFFFFF;
+    --text-secondary:#A1A1AA;
+
+    --border:#27272A;
+
+    --radius:16px;
+
+    --transition:.3s;
+
+    --font:'Inter',sans-serif;
+
+}
